@@ -139,7 +139,7 @@
   ],
   "first_seen": "2026-10-16 22:37:42",
   "last_change": "2026-12-03 19:02:44",
-  "last_alive": "2026-12-03",
+  "last_alive": "2026-12-04",
   "manifest_cache": {
     "name": "$azhash$9$7$461$facdebb4183e3feb",
     "names": [
@@ -161,7 +161,7 @@
     "entries": 66051,
     "bytes": 4241413
   },
-  "last_probe": "2026-12-03 23:58:51",
+  "last_probe": "2026-12-04 00:00:51",
   "content_signature": "4cc9c0741fac1596e682afba904c091e689a917bbb83366e22c74b11ac81ce60",
   "content_schema": 1,
   "manifest_names": [
