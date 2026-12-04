@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "id": "task-9.7.461-4cc9c0741fac1596",
+  "id": "task-9.7.461-1c5952f57fa17f0e",
   "action": "hotupdate",
-  "target_azhash": "$azhash$9$7$461$facdebb4183e3feb",
+  "target_azhash": "$azhash$9$7$461$d447fa64ac165754",
   "target_version": "9.7.461",
-  "target_content_signature": "4cc9c0741fac1596e682afba904c091e689a917bbb83366e22c74b11ac81ce60",
+  "target_content_signature": "1c5952f57fa17f0e853036ffbe6c2e5d2094487d364e570dbfc71a747829094c",
   "manifest_names": [
-    "$azhash$9$7$461$facdebb4183e3feb",
+    "$azhash$9$7$461$d447fa64ac165754",
     "$cvhash$1497$f7252ea1a4ecf1eb",
     "$l2dhash$1626$82f6aaca5b178991",
     "$pichash$1313$5727c6fc0df2d577",
     "$bgmhash$1300$d10f89b716830704",
-    "$paintinghash$1828$d7a9c84a85804f54",
+    "$paintinghash$1828$b293dddd2bea2c78",
     "$mangahash$1343$8f960df452ece83f",
     "$cipherhash$1310$5caeaadfa764a04e",
     "$dormhash$1552$932107d5bf31bc5f",
@@ -19,11 +19,11 @@
   ],
   "from_azhash": "$azhash$9$7$445$8d9efee5556b3ec9",
   "from_version": "9.7.445",
-  "issued_at": "2026-12-03 19:02:44",
+  "issued_at": "2026-12-04 19:04:34",
   "issued_reason": "本机 9.7.445 落后于云端 9.7.461",
   "status": "pending",
   "claimed_at": null,
   "finished_at": null,
   "result": null,
-  "updated_at": "2026-12-03 19:02:44"
+  "updated_at": "2026-12-04 19:04:34"
 }
