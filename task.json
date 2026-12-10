@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "id": "task-9.8.160-325c7a9d6c6478fb",
+  "id": "task-9.8.160-3cada85bd25ba42d",
   "action": "hotupdate",
-  "target_azhash": "$azhash$9$8$160$255a981853854125",
+  "target_azhash": "$azhash$9$8$160$7e68a3092223ff26",
   "target_version": "9.8.160",
-  "target_content_signature": "325c7a9d6c6478fb4e5f143f905528d642664309ee23cfef016afcba3d612464",
+  "target_content_signature": "3cada85bd25ba42dcfeea1eab4dca3933278506bbcd6f5a3d471920e10b5a854",
   "manifest_names": [
-    "$azhash$9$8$160$255a981853854125",
+    "$azhash$9$8$160$7e68a3092223ff26",
     "$cvhash$1498$df7f7bd87460a6f7",
     "$l2dhash$1701$90c87dd3c197f8bc",
     "$pichash$1400$2db3f23c0cb85386",
@@ -19,11 +19,11 @@
   ],
   "from_azhash": "$azhash$9$7$445$8d9efee5556b3ec9",
   "from_version": "9.7.445",
-  "issued_at": "2026-12-10 10:55:29",
+  "issued_at": "2026-12-10 15:24:40",
   "issued_reason": "本机 9.7.445 落后于云端 9.8.160",
   "status": "pending",
   "claimed_at": null,
   "finished_at": null,
   "result": null,
-  "updated_at": "2026-12-10 10:55:29"
+  "updated_at": "2026-12-10 15:24:40"
 }
