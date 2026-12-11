@@ -1,8 +1,8 @@
 {
   "_说明": "版本哨兵状态，由 GitHub Actions 自动维护（不要手改）。azhash = 上次观测到的版本指纹；version = 对应版本号；changes = 累计检测到多少次变化；history = 变化历史（最近 200 条）；last_alive = 每日心跳（用于避免 scheduled workflow 因 60 天无活动被禁用）。",
-  "azhash": "$azhash$9$8$160$b06a9fb4e89d1b2e",
+  "azhash": "$azhash$9$8$160$4129358c7ba16e12",
   "version": "9.8.160",
-  "changes": 27,
+  "changes": 28,
   "history": [
     {
       "azhash": "$azhash$9$7$410$18e78750de62b4a0",
@@ -165,15 +165,21 @@
       "version": "9.8.160",
       "at": "2026-12-11 16:38:33",
       "from": "$azhash$9$8$160$46e955bdf6fa8344"
+    },
+    {
+      "azhash": "$azhash$9$8$160$4129358c7ba16e12",
+      "version": "9.8.160",
+      "at": "2026-12-11 19:14:41",
+      "from": "$azhash$9$8$160$b06a9fb4e89d1b2e"
     }
   ],
   "first_seen": "2026-10-16 22:37:42",
-  "last_change": "2026-12-11 16:38:33",
+  "last_change": "2026-12-11 19:14:41",
   "last_alive": "2026-12-11",
   "manifest_cache": {
-    "name": "$azhash$9$8$160$b06a9fb4e89d1b2e",
+    "name": "$azhash$9$8$160$4129358c7ba16e12",
     "names": [
-      "$azhash$9$8$160$b06a9fb4e89d1b2e",
+      "$azhash$9$8$160$4129358c7ba16e12",
       "$cvhash$1498$df7f7bd87460a6f7",
       "$l2dhash$1701$90c87dd3c197f8bc",
       "$pichash$1400$2db3f23c0cb85386",
@@ -184,18 +190,18 @@
       "$dormhash$1603$f1a5d40475d7d329",
       "$maphash$401$a0b8554292f8d185"
     ],
-    "signature": "eed1ac22871f4e43c0d9eb540670e1b074807ece8045cf77efc310b06542f0e2",
-    "etag": "\"22CB49410363CFA0B893E0DA4675BCA9\"",
-    "last_modified": "Fri, 11 Dec 2026 07:50:23 GMT",
-    "endpoint": "https://blhx-patch-oss.oss-cn-hangzhou.aliyuncs.com/android/hash/$azhash$9$8$160$b06a9fb4e89d1b2e",
+    "signature": "637a03a9216d28f8a4c4daf9eab3b085cc722d89f8fe630f1ad85acf3279c674",
+    "etag": "\"52FED6622C1AEDB82A6A56CCA427B5C4\"",
+    "last_modified": "Fri, 11 Dec 2026 10:37:07 GMT",
+    "endpoint": "https://blhx-patch-oss.oss-cn-hangzhou.aliyuncs.com/android/hash/$azhash$9$8$160$4129358c7ba16e12",
     "entries": 66154,
-    "bytes": 4249703
+    "bytes": 4249702
   },
-  "last_probe": "2026-12-11 19:13:41",
-  "content_signature": "eed1ac22871f4e43c0d9eb540670e1b074807ece8045cf77efc310b06542f0e2",
+  "last_probe": "2026-12-11 19:14:41",
+  "content_signature": "637a03a9216d28f8a4c4daf9eab3b085cc722d89f8fe630f1ad85acf3279c674",
   "content_schema": 1,
   "manifest_names": [
-    "$azhash$9$8$160$b06a9fb4e89d1b2e",
+    "$azhash$9$8$160$4129358c7ba16e12",
     "$cvhash$1498$df7f7bd87460a6f7",
     "$l2dhash$1701$90c87dd3c197f8bc",
     "$pichash$1400$2db3f23c0cb85386",
