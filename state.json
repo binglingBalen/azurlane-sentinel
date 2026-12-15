@@ -199,11 +199,11 @@
     "signature": "5cdbec3ab94a07c8e3813860adb8bc03d647cf1644d63fc90cc8ec8904b3db58",
     "etag": "\"8B97D1F42B9561BB87777E0BE9E66538\"",
     "last_modified": "Mon, 14 Dec 2026 09:35:51 GMT",
-    "endpoint": "https://blhx-patch-oss.oss-cn-hangzhou.aliyuncs.com/android/hash/$azhash$9$8$160$9b16f4ebae8123bc",
+    "endpoint": "https://line3-patch-blhx.bilibiligame.net/android/hash/$azhash$9$8$160$9b16f4ebae8123bc",
     "entries": 66155,
     "bytes": 4249766
   },
-  "last_probe": "2026-12-15 20:01:12",
+  "last_probe": "2026-12-15 20:04:33",
   "content_signature": "5cdbec3ab94a07c8e3813860adb8bc03d647cf1644d63fc90cc8ec8904b3db58",
   "content_schema": 1,
   "manifest_names": [
