@@ -6,25 +6,25 @@
   "sharecfg_count": 32,
   "lua_files": null,
   "busy": true,
-  "phase": "failed",
-  "lock": true,
-  "pid": 26136,
-  "online_at": "2026-12-16 16:31:42",
+  "phase": "claim",
+  "lock": false,
+  "pid": 10220,
+  "online_at": "2026-12-16 16:32:56",
   "last_hotupdate": "2026-12-16 15:41:07",
-  "note": "例行上报（once）",
+  "note": "认领 task-9.8.166-17a61fcba8d67ecf",
   "deferred_assets": {},
   "asset_snapshot_version": "9.7.445",
   "content_signature": null,
   "content_schema": 1,
   "generation_pending": true,
   "description_audit": {
-    "version": "9.8.165",
-    "signature": "3b8ee68a6e7dd621090ffeaf68034c179c62ac3c05d361dad45ffd2892f0a466",
+    "version": "9.8.166",
+    "signature": "9d9315c9f651f7b537f55a19bae2d3ed34ca3afe4e0cb7f3b127d57ae4a83c9d",
     "status": "reviewing",
-    "generated": "2026-12-16 15:08:25",
+    "generated": "2026-12-16 16:31:28",
     "counts": {
-      "confirmed_equal": 27029,
-      "confirmed_difference": 827
+      "confirmed_equal": 27035,
+      "confirmed_difference": 821
     },
     "skills": 2401,
     "level_records": 19663,
@@ -34,10 +34,10 @@
     "whole_skill_levels_closed": 181,
     "acceptance": {
       "accepted": false,
-      "remaining_tasks": 137211,
+      "remaining_tasks": 137241,
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-16 15:54:02",
+  "progress_at": "2026-12-16 16:32:56",
   "stage": null
 }
