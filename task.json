@@ -21,11 +21,28 @@
   "from_version": "9.8.166",
   "issued_at": "2026-12-16 17:30:11",
   "issued_reason": "本机 9.8.166 落后于云端 9.8.166",
-  "status": "running",
+  "status": "done",
   "claimed_at": "2026-12-16 17:30:32",
-  "finished_at": null,
-  "result": null,
-  "updated_at": "2026-12-16 17:30:32",
+  "finished_at": "2026-12-16 17:31:30",
+  "result": {
+    "ok": true,
+    "pending": null,
+    "error": null,
+    "executed": true,
+    "check_only": false,
+    "server_content_signature": "17a61fcba8d67ecff0df995a284f58498f6f1dbba8888d418c018b6712b97270",
+    "deferred_assets": {
+      "version": "9.8.166",
+      "baseline": "9.7.445",
+      "count": 92114,
+      "total_mb": 26383.0,
+      "max_mb": 3000,
+      "reason": "over_cap"
+    },
+    "changed": true,
+    "message": "无新船且无新资产 (共 1022 艘)"
+  },
+  "updated_at": "2026-12-16 17:31:30",
   "claimed_pid": 28368,
   "claim_token": "0d33754dc44b405ca0a7410c5a79b3e7"
 }
