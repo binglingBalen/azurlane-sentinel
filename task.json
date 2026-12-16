@@ -21,14 +21,12 @@
   "from_version": "9.8.166",
   "issued_at": "2026-12-16 16:24:11",
   "issued_reason": "本机 9.8.166 落后于云端 9.8.166",
-  "status": "running",
+  "status": "done",
   "claimed_at": "2026-12-16 16:51:33",
-  "finished_at": "2026-12-16 16:40:02",
+  "finished_at": "2026-12-16 16:52:01",
   "result": {
-    "ok": false,
-    "pending": [
-      "description_audit"
-    ],
+    "ok": true,
+    "pending": null,
     "error": null,
     "executed": true,
     "check_only": false,
@@ -42,9 +40,9 @@
       "reason": "over_cap"
     },
     "changed": true,
-    "message": "本轮无新增舰船出图任务，素材待补 26383.0 MiB, 兵装更新 4 艘/4 张, 天运更新 33 艘/33 艘完成, META战 24 张, 角色更新 9 艘/弹幕图 9 张, 主线关卡 269 份, 编队指引 6 张, 指挥猫 36 张 -> 20261216_更新_v2"
+    "message": "出图复核和自动查错完成，已核对 1572 项配置，素材待补 26383.0 MiB"
   },
-  "updated_at": "2026-12-16 16:51:34",
+  "updated_at": "2026-12-16 16:52:01",
   "claimed_pid": 13932,
   "claim_token": "091505b16e7a4223bc16469d757e0f85",
   "audit_retry_of": "8dcc06bb7dbf47e0804dd1b5c80714c6"
