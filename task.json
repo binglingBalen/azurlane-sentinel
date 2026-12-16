@@ -17,18 +17,13 @@
     "$dormhash$1604$c11507bf22f4839c",
     "$maphash$402$8c22677fcae1f2f9"
   ],
-  "from_azhash": "$azhash$9$8$165$85dffb48d6ae365c",
-  "from_version": "9.8.165",
-  "issued_at": "2026-12-16 15:40:14",
-  "issued_reason": "本机 9.8.165 落后于云端 9.8.166",
-  "status": "failed",
-  "claimed_at": "2026-12-16 15:40:32",
-  "finished_at": "2026-12-16 15:54:08",
-  "result": {
-    "ok": false,
-    "error": "RuntimeError: 新资产 26383.0 MiB 超出 3000 MiB，已保留图片和任务，资产快照未推进"
-  },
-  "updated_at": "2026-12-16 15:54:09",
-  "claimed_pid": 13800,
-  "claim_token": "e9d13016685d4e168d5e14167f5d0b31"
+  "from_azhash": "$azhash$9$8$166$a4cc90bc2a494734",
+  "from_version": "9.8.166",
+  "issued_at": "2026-12-16 16:24:11",
+  "issued_reason": "本机 9.8.166 落后于云端 9.8.166",
+  "status": "pending",
+  "claimed_at": null,
+  "finished_at": null,
+  "result": null,
+  "updated_at": "2026-12-16 16:24:11"
 }
