@@ -1,72 +1,41 @@
 {
   "host": "GJS-20230826YWD",
-  "azhash": "$azhash$9$7$445$8d9efee5556b3ec9",
-  "version": "9.7.445",
-  "scripts64_md5": "f23b9a86e88f4e6d8ab8bad088567d8d",
+  "azhash": "$azhash$9$8$160$9b16f4ebae8123bc",
+  "version": "9.8.160",
+  "scripts64_md5": "9473469facfaf163e215a07901733f88",
   "sharecfg_count": 32,
   "lua_files": null,
   "busy": false,
-  "phase": "done",
+  "phase": "failed",
   "lock": false,
-  "pid": 10540,
-  "online_at": "2026-11-21 01:48:29",
-  "last_hotupdate": "2026-11-19 21:01:29",
-  "note": "例行上报（loop）",
-  "content_signature": "58aebba64de70bdd594a8b4fda23b97dd303acf0188b4d81d908b6365c832940",
+  "pid": 28924,
+  "online_at": "2026-12-16 14:50:47",
+  "last_hotupdate": "2026-12-16 10:10:57",
+  "note": "认领 task-9.8.165-05e3dff8bd251853",
+  "content_signature": null,
   "content_schema": 1,
-  "generation_pending": false,
+  "generation_pending": true,
   "description_audit": {
-    "version": "9.7.445",
-    "signature": "16426f58844fe6ec54f006a99bee4882085ffd880b687b0d07a7a8657836df7c",
+    "version": "9.8.160",
+    "signature": "cc93e8e6bc3ea2b30b1a9064c72eae805adbff4c7daad8cd61ff58842a752c84",
     "status": "reviewing",
-    "generated": "2026-11-19 21:21:09",
+    "generated": "2026-12-16 14:44:54",
     "counts": {
-      "confirmed_equal": 26380,
+      "confirmed_equal": 26663,
       "confirmed_difference": 821
     },
-    "skills": 2362,
-    "level_records": 19336,
-    "public_level_records": 19329,
-    "internal_runtime_records": 7,
+    "skills": 2382,
+    "level_records": 19500,
+    "public_level_records": 19492,
+    "internal_runtime_records": 8,
     "level_policy": "Declared max_level; max_level=0 is one separately labelled internal default-level inspection, not a trainable level.",
     "whole_skill_levels_closed": 181,
     "acceptance": {
       "accepted": false,
-      "remaining_tasks": 133847,
+      "remaining_tasks": 135324,
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
-    },
-    "changes": {
-      "mode": "package_comparison",
-      "counts": {
-        "still_present": 821
-      },
-      "current_snapshot": {
-        "snapshot": "图片\\20261119-212109-16426f58\\核查快照.json.gz",
-        "sha256": "de7d421968aa6f151232fb95f1322ebdd474323f2004749f8ef3aa53014ca998",
-        "signature": "16426f58844fe6ec54f006a99bee4882085ffd880b687b0d07a7a8657836df7c",
-        "version": "9.7.445",
-        "game_signature": "2a4ecf146014f261e2c2fe21f748557e8a857fa6bf89f8fc8c9b1d72b7b44412"
-      },
-      "official_repair_counts": {},
-      "baseline_snapshot": {
-        "snapshot": "图片\\20261119-151604-a688b2b5\\核查快照.json.gz",
-        "sha256": "74130dfc304b4d9625039f200b5c3a7a50f5f704432bb645bbc91ea7d8d23391",
-        "signature": "a688b2b5c7738c08d062d9926c5301d3fbd152d32ed637b38dca065999fe0739",
-        "version": "9.7.445",
-        "game_signature": "5ca903dc78e264107cf9871ca1db823edfc3db78b40460153acfc959ff9255b0"
-      },
-      "html": "D:\\桌面\\AI工作区\\dsh\\碧蓝自动拆包\\成果区\\常规资产成果\\舰船\\统计图表\\描述代码核查\\修复对照.html",
-      "json": "D:\\桌面\\AI工作区\\dsh\\碧蓝自动拆包\\成果区\\常规资产成果\\舰船\\统计图表\\描述代码核查\\修复对照.json",
-      "csv": "D:\\桌面\\AI工作区\\dsh\\碧蓝自动拆包\\成果区\\常规资产成果\\舰船\\统计图表\\描述代码核查\\修复对照.csv",
-      "images": [
-        {
-          "file": "D:\\桌面\\AI工作区\\dsh\\碧蓝自动拆包\\成果区\\常规资产成果\\舰船\\统计图表\\描述代码核查\\图片\\20261119-212109-16426f58\\修复对照-01.png",
-          "sha256": "4e442f7ba6a6a731b1f5ca81266a89a9865849fb744fcfc96780e454289c4b6d",
-          "width": 3200,
-          "height": 598,
-          "rows": []
-        }
-      ]
     }
-  }
+  },
+  "progress_at": "2026-12-16 10:49:36",
+  "stage": null
 }
