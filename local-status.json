@@ -6,12 +6,12 @@
   "sharecfg_count": 32,
   "lua_files": null,
   "busy": true,
-  "phase": "partial",
-  "lock": true,
-  "pid": 32068,
-  "online_at": "2026-12-16 16:49:12",
+  "phase": "claim",
+  "lock": false,
+  "pid": 13932,
+  "online_at": "2026-12-16 16:51:33",
   "last_hotupdate": "2026-12-16 15:41:07",
-  "note": "例行上报（once）",
+  "note": "认领 task-9.8.166-17a61fcba8d67ecf",
   "deferred_assets": {
     "version": "9.8.166",
     "baseline": "9.7.445",
@@ -23,12 +23,12 @@
   "asset_snapshot_version": "9.7.445",
   "content_signature": "17a61fcba8d67ecff0df995a284f58498f6f1dbba8888d418c018b6712b97270",
   "content_schema": 1,
-  "generation_pending": true,
+  "generation_pending": false,
   "description_audit": {
     "version": "9.8.166",
-    "signature": "9d9315c9f651f7b537f55a19bae2d3ed34ca3afe4e0cb7f3b127d57ae4a83c9d",
+    "signature": "014702036cefcabec0a2889bd20d5a9f0d9dd37bd17f5f120a56d3284a16cb5e",
     "status": "reviewing",
-    "generated": "2026-12-16 16:31:28",
+    "generated": "2026-12-16 16:50:11",
     "counts": {
       "confirmed_equal": 27035,
       "confirmed_difference": 821
@@ -45,6 +45,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-16 16:39:51",
+  "progress_at": "2026-12-16 16:51:33",
   "stage": null
 }
