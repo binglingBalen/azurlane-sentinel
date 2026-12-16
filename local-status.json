@@ -5,13 +5,13 @@
   "scripts64_md5": "45ae11913d05647eea2d5b09868832c1",
   "sharecfg_count": 32,
   "lua_files": null,
-  "busy": true,
-  "phase": "running",
-  "lock": true,
+  "busy": false,
+  "phase": "done",
+  "lock": false,
   "pid": 9232,
-  "online_at": "2026-12-16 20:24:36",
+  "online_at": "2026-12-16 20:26:02",
   "last_hotupdate": "2026-12-16 20:20:54",
-  "note": "例行上报（once）",
+  "note": "task-9.8.166-8d28ba4cdf234b91 → done",
   "deferred_assets": {
     "version": "9.8.166",
     "baseline": "9.7.445",
@@ -26,9 +26,9 @@
   "generation_pending": false,
   "description_audit": {
     "version": "9.8.166",
-    "signature": "014702036cefcabec0a2889bd20d5a9f0d9dd37bd17f5f120a56d3284a16cb5e",
+    "signature": "86720670290ac8a3fed06861914aaf45bcfed39c1644c8ad783727fa27df98b5",
     "status": "reviewing",
-    "generated": "2026-12-16 16:50:11",
+    "generated": "2026-12-16 20:24:54",
     "counts": {
       "confirmed_equal": 27035,
       "confirmed_difference": 821
@@ -45,6 +45,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-16 20:22:46",
-  "stage": 3
+  "progress_at": "2026-12-16 20:25:55",
+  "stage": null
 }
