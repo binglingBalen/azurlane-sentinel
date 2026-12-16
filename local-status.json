@@ -9,7 +9,7 @@
   "phase": "running",
   "lock": true,
   "pid": 28924,
-  "online_at": "2026-12-16 14:57:21",
+  "online_at": "2026-12-16 14:59:33",
   "last_hotupdate": "2026-12-16 14:52:01",
   "note": "例行上报（once）",
   "content_signature": null,
@@ -36,6 +36,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-16 14:57:13",
+  "progress_at": "2026-12-16 14:59:04",
   "stage": 2
 }
