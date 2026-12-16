@@ -21,9 +21,11 @@
   "from_version": "9.8.165",
   "issued_at": "2026-12-16 15:40:14",
   "issued_reason": "本机 9.8.165 落后于云端 9.8.166",
-  "status": "pending",
-  "claimed_at": null,
+  "status": "running",
+  "claimed_at": "2026-12-16 15:40:32",
   "finished_at": null,
   "result": null,
-  "updated_at": "2026-12-16 15:40:14"
+  "updated_at": "2026-12-16 15:40:32",
+  "claimed_pid": 13800,
+  "claim_token": "e9d13016685d4e168d5e14167f5d0b31"
 }
