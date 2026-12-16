@@ -21,15 +21,14 @@
   "from_version": "9.7.445",
   "issued_at": "2026-12-16 10:46:58",
   "issued_reason": "本机 9.7.445 落后于云端 9.8.165",
-  "status": "running",
+  "status": "failed",
   "claimed_at": "2026-12-16 15:09:19",
-  "finished_at": null,
+  "finished_at": "2026-12-16 15:22:40",
   "result": {
     "ok": false,
-    "pending": true,
-    "reason": "worker_interrupted"
+    "error": "RuntimeError: 新资产 26372.1 MiB 超出 3000 MiB，已保留图片和任务，资产快照未推进"
   },
-  "updated_at": "2026-12-16 15:09:19",
+  "updated_at": "2026-12-16 15:22:40",
   "claimed_pid": 31976,
   "claim_token": "ed7474abc28e45d88850c08f6f1e99d6"
 }
