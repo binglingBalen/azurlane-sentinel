@@ -21,11 +21,15 @@
   "from_version": "9.7.445",
   "issued_at": "2026-12-16 10:46:58",
   "issued_reason": "本机 9.7.445 落后于云端 9.8.165",
-  "status": "running",
+  "status": "pending",
   "claimed_at": "2026-12-16 14:50:47",
   "finished_at": null,
-  "result": null,
-  "updated_at": "2026-12-16 14:50:47",
+  "result": {
+    "ok": false,
+    "pending": true,
+    "reason": "worker_interrupted"
+  },
+  "updated_at": "2026-12-16 15:06:54",
   "claimed_pid": 28924,
   "claim_token": "585e839528dc47ecba9abd616a4328bc"
 }
