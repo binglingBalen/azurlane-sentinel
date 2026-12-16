@@ -9,7 +9,7 @@
   "phase": "running",
   "lock": true,
   "pid": 10220,
-  "online_at": "2026-12-16 16:35:10",
+  "online_at": "2026-12-16 16:37:19",
   "last_hotupdate": "2026-12-16 15:41:07",
   "note": "例行上报（once）",
   "deferred_assets": {},
@@ -38,6 +38,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-16 16:34:54",
-  "stage": 1
+  "progress_at": "2026-12-16 16:37:09",
+  "stage": 2
 }
