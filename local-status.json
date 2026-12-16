@@ -8,8 +8,8 @@
   "busy": false,
   "phase": "done",
   "lock": false,
-  "pid": 19468,
-  "online_at": "2026-12-16 17:40:32",
+  "pid": 32352,
+  "online_at": "2026-12-16 17:42:44",
   "last_hotupdate": "2026-12-16 15:41:07",
   "note": "例行上报（once）",
   "deferred_assets": {
@@ -23,7 +23,7 @@
   "asset_snapshot_version": "9.7.445",
   "content_signature": "17a61fcba8d67ecff0df995a284f58498f6f1dbba8888d418c018b6712b97270",
   "content_schema": 1,
-  "generation_pending": false,
+  "generation_pending": true,
   "description_audit": {
     "version": "9.8.166",
     "signature": "014702036cefcabec0a2889bd20d5a9f0d9dd37bd17f5f120a56d3284a16cb5e",
