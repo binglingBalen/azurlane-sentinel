@@ -1,17 +1,17 @@
 {
   "host": "GJS-20230826YWD",
-  "azhash": "$azhash$9$8$165$85dffb48d6ae365c",
-  "version": "9.8.165",
-  "scripts64_md5": "4809cdf497b983f586ac1e84f432f2a2",
+  "azhash": "$azhash$9$8$166$a4cc90bc2a494734",
+  "version": "9.8.166",
+  "scripts64_md5": "7692614160746e10d0eb40e69578febc",
   "sharecfg_count": 32,
   "lua_files": null,
   "busy": true,
-  "phase": "claim",
-  "lock": false,
+  "phase": "running",
+  "lock": true,
   "pid": 13800,
-  "online_at": "2026-12-16 15:40:32",
-  "last_hotupdate": "2026-12-16 14:52:01",
-  "note": "认领 task-9.8.166-17a61fcba8d67ecf",
+  "online_at": "2026-12-16 15:42:40",
+  "last_hotupdate": "2026-12-16 15:41:07",
+  "note": "例行上报（once）",
   "content_signature": null,
   "content_schema": 1,
   "generation_pending": true,
@@ -36,6 +36,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-16 15:40:32",
-  "stage": null
+  "progress_at": "2026-12-16 15:42:21",
+  "stage": 2
 }
