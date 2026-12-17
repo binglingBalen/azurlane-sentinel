@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "id": "task-9.8.166-8d28ba4cdf234b91",
+  "id": "task-9.8.166-52067332b4f3b1f4",
   "action": "hotupdate",
-  "target_azhash": "$azhash$9$8$166$1f730e90bbef6cef",
+  "target_azhash": "$azhash$9$8$166$8103161f42f67c02",
   "target_version": "9.8.166",
-  "target_content_signature": "8d28ba4cdf234b9151fdea7a336a8bc2a50aa5031ef3929aef0810417208b9ed",
+  "target_content_signature": "52067332b4f3b1f46dd34af327d59b8add9dd982e78bf0419965096b35e45a65",
   "manifest_names": [
-    "$azhash$9$8$166$1f730e90bbef6cef",
+    "$azhash$9$8$166$8103161f42f67c02",
     "$cvhash$1505$8145315a1a268203",
     "$l2dhash$1714$87170e2e4b729c82",
     "$pichash$1400$2db3f23c0cb85386",
@@ -17,32 +17,13 @@
     "$dormhash$1604$c11507bf22f4839c",
     "$maphash$402$8c22677fcae1f2f9"
   ],
-  "from_azhash": "$azhash$9$8$166$a4cc90bc2a494734",
+  "from_azhash": "$azhash$9$8$166$1f730e90bbef6cef",
   "from_version": "9.8.166",
-  "issued_at": "2026-12-16 20:19:25",
+  "issued_at": "2026-12-17 14:54:23",
   "issued_reason": "本机 9.8.166 落后于云端 9.8.166",
-  "status": "done",
-  "claimed_at": "2026-12-16 20:20:14",
-  "finished_at": "2026-12-16 20:26:02",
-  "result": {
-    "ok": true,
-    "pending": [],
-    "error": null,
-    "executed": true,
-    "check_only": false,
-    "server_content_signature": "8d28ba4cdf234b9151fdea7a336a8bc2a50aa5031ef3929aef0810417208b9ed",
-    "deferred_assets": {
-      "version": "9.8.166",
-      "baseline": "9.7.445",
-      "count": 92102,
-      "total_mb": 26321.3,
-      "max_mb": 3000,
-      "reason": "over_cap"
-    },
-    "changed": true,
-    "message": "本轮无新增舰船出图任务，素材待补 26321.3 MiB, 内容级分析完成(节点 7) -> 20261216_更新_v3"
-  },
-  "updated_at": "2026-12-16 20:26:02",
-  "claimed_pid": 9232,
-  "claim_token": "ffb19422d2ab42c3ad7c27212b55bd7f"
+  "status": "pending",
+  "claimed_at": null,
+  "finished_at": null,
+  "result": null,
+  "updated_at": "2026-12-17 14:54:23"
 }
