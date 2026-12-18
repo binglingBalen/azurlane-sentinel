@@ -21,11 +21,28 @@
   "from_version": "9.8.166",
   "issued_at": "2026-12-18 20:31:40",
   "issued_reason": "本机 9.8.166 落后于云端 9.8.166",
-  "status": "running",
+  "status": "done",
   "claimed_at": "2026-12-18 20:32:40",
-  "finished_at": null,
-  "result": null,
-  "updated_at": "2026-12-18 20:32:40",
+  "finished_at": "2026-12-18 20:39:20",
+  "result": {
+    "ok": true,
+    "pending": [],
+    "error": null,
+    "executed": true,
+    "check_only": false,
+    "server_content_signature": "77546cb5d7fe4f397c76d29f88a47f2875c7ce85d1c82ffd675b60ec3b0d953e",
+    "deferred_assets": {
+      "version": "9.8.166",
+      "baseline": "9.7.445",
+      "count": 92026,
+      "total_mb": 26259.7,
+      "max_mb": 3000,
+      "reason": "over_cap"
+    },
+    "changed": true,
+    "message": "本轮无新增舰船出图任务，素材待补 26259.7 MiB, 内容级分析完成(节点 4) -> 20261218_更新"
+  },
+  "updated_at": "2026-12-18 20:39:20",
   "claimed_pid": 32096,
   "claim_token": "e974f02086ad48bf93e20ef71bed237d"
 }
