@@ -9,21 +9,21 @@
   "phase": "running",
   "lock": true,
   "pid": 32096,
-  "online_at": "2026-12-18 20:34:53",
+  "online_at": "2026-12-18 20:37:03",
   "last_hotupdate": "2026-12-18 20:32:57",
   "note": "例行上报（once）",
   "deferred_assets": {
     "version": "9.8.166",
     "baseline": "9.7.445",
-    "count": 92096,
-    "total_mb": 26307.9,
+    "count": 92026,
+    "total_mb": 26259.7,
     "max_mb": 3000,
     "reason": "over_cap"
   },
   "asset_snapshot_version": "9.7.445",
-  "content_signature": null,
+  "content_signature": "77546cb5d7fe4f397c76d29f88a47f2875c7ce85d1c82ffd675b60ec3b0d953e",
   "content_schema": 1,
-  "generation_pending": true,
+  "generation_pending": false,
   "description_audit": {
     "version": "9.8.166",
     "signature": "e4fdc5f0d6ef7b010a6e3db85e84fd8425a37a7d0e8b78794e4e216c0c465f84",
@@ -45,6 +45,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-18 20:34:09",
-  "stage": 2
+  "progress_at": "2026-12-18 20:35:40",
+  "stage": 3
 }
