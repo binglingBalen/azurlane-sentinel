@@ -9,7 +9,7 @@
   "phase": "running",
   "lock": true,
   "pid": 32096,
-  "online_at": "2026-12-18 20:37:03",
+  "online_at": "2026-12-18 20:39:11",
   "last_hotupdate": "2026-12-18 20:32:57",
   "note": "例行上报（once）",
   "deferred_assets": {
@@ -26,9 +26,9 @@
   "generation_pending": false,
   "description_audit": {
     "version": "9.8.166",
-    "signature": "e4fdc5f0d6ef7b010a6e3db85e84fd8425a37a7d0e8b78794e4e216c0c465f84",
+    "signature": "fd31fee51403d3dd650b5220edadb44e0fb493887dcf00c8a2ad8be2f6f6680a",
     "status": "reviewing",
-    "generated": "2026-12-17 15:00:45",
+    "generated": "2026-12-18 20:37:59",
     "counts": {
       "confirmed_equal": 27035,
       "confirmed_difference": 821
@@ -45,6 +45,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-18 20:35:40",
+  "progress_at": "2026-12-18 20:38:37",
   "stage": 3
 }
