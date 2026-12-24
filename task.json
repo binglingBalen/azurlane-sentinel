@@ -1,50 +1,29 @@
 {
   "schema": 2,
-  "id": "task-9.8.174-bbb98f34b26844e4",
+  "id": "task-9.8.174-bd6086387899084f",
   "action": "hotupdate",
-  "target_azhash": "$azhash$9$8$174$86d2fd1f90c0439b",
+  "target_azhash": "$azhash$9$8$174$6cf79930b29cdb1e",
   "target_version": "9.8.174",
-  "target_content_signature": "bbb98f34b26844e44f23a3a6c562cafe44cc477241e485f014f1ba949365261a",
+  "target_content_signature": "bd6086387899084f5dc70ad52e1e6526b296b5a92a7b1a3d7090f80688c5779f",
   "manifest_names": [
-    "$azhash$9$8$174$86d2fd1f90c0439b",
+    "$azhash$9$8$174$6cf79930b29cdb1e",
     "$cvhash$1507$1383bc7e93031c06",
-    "$l2dhash$1722$5d6d04ed55a8a2fe",
+    "$l2dhash$1722$01923eaa9eba9611",
     "$pichash$1400$2db3f23c0cb85386",
     "$bgmhash$1400$2db3f23c0cb85386",
-    "$paintinghash$1922$89a260577ea69ae1",
+    "$paintinghash$1922$85a55955ab6057a4",
     "$mangahash$1401$dba1d11cbd301983",
     "$cipherhash$1310$5caeaadfa764a04e",
-    "$dormhash$1612$f70f9c3fd7160d0a",
-    "$maphash$408$691437546fc86c16"
+    "$dormhash$1612$53a5625ed2e36cc8",
+    "$maphash$408$8ea51be9cca211ac"
   ],
-  "from_azhash": "$azhash$9$8$166$2103900258ce4bc9",
-  "from_version": "9.8.166",
-  "issued_at": "2026-12-24 11:12:54",
-  "issued_reason": "本机 9.8.166 落后于云端 9.8.174",
-  "status": "failed",
-  "claimed_at": "2026-12-24 11:41:41",
-  "finished_at": "2026-12-24 11:42:36",
-  "result": {
-    "ok": false,
-    "pending": [
-      "description_audit"
-    ],
-    "error": null,
-    "executed": true,
-    "check_only": false,
-    "server_content_signature": "bbb98f34b26844e44f23a3a6c562cafe44cc477241e485f014f1ba949365261a",
-    "deferred_assets": {
-      "version": "9.8.174",
-      "baseline": "9.7.445",
-      "count": 91907,
-      "total_mb": 26008.3,
-      "max_mb": 3000,
-      "reason": "over_cap"
-    },
-    "changed": true,
-    "message": "已复核上批出图文件，续跑自动查错"
-  },
-  "updated_at": "2026-12-24 11:42:36",
-  "claimed_pid": 36204,
-  "claim_token": "bc2126a4474949d0b221aa38e119acb6"
+  "from_azhash": "$azhash$9$8$174$55491234c44c151f",
+  "from_version": "9.8.174",
+  "issued_at": "2026-12-24 22:59:38",
+  "issued_reason": "本机 9.8.174 落后于云端 9.8.174",
+  "status": "pending",
+  "claimed_at": null,
+  "finished_at": null,
+  "result": null,
+  "updated_at": "2026-12-24 22:59:38"
 }
