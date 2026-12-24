@@ -1,16 +1,16 @@
 {
   "host": "GJS-20230826YWD",
-  "azhash": "$azhash$9$8$166$2103900258ce4bc9",
-  "version": "9.8.166",
-  "scripts64_md5": "26ef4558539e9d5a0d14eb009ff01071",
+  "azhash": "$azhash$9$8$174$86d2fd1f90c0439b",
+  "version": "9.8.174",
+  "scripts64_md5": "d7928f3321dd8b6fc9d123a6f920a991",
   "sharecfg_count": 32,
   "lua_files": null,
   "busy": true,
-  "phase": "done",
+  "phase": "running",
   "lock": true,
-  "pid": 30172,
-  "online_at": "2026-12-24 11:13:11",
-  "last_hotupdate": "2026-12-18 20:32:57",
+  "pid": 36836,
+  "online_at": "2026-12-24 11:16:15",
+  "last_hotupdate": "2026-12-24 11:15:27",
   "note": "例行上报（once）",
   "deferred_assets": {
     "version": "9.8.166",
@@ -21,9 +21,9 @@
     "reason": "over_cap"
   },
   "asset_snapshot_version": "9.7.445",
-  "content_signature": "77546cb5d7fe4f397c76d29f88a47f2875c7ce85d1c82ffd675b60ec3b0d953e",
+  "content_signature": null,
   "content_schema": 1,
-  "generation_pending": false,
+  "generation_pending": true,
   "description_audit": {
     "version": "9.8.166",
     "signature": "fd31fee51403d3dd650b5220edadb44e0fb493887dcf00c8a2ad8be2f6f6680a",
@@ -45,6 +45,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-18 20:39:13",
-  "stage": null
+  "progress_at": "2026-12-24 11:16:11",
+  "stage": 1
 }
