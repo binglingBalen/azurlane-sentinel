@@ -8,8 +8,8 @@
   "busy": true,
   "phase": "running",
   "lock": true,
-  "pid": 40340,
-  "online_at": "2026-12-24 15:45:36",
+  "pid": 35904,
+  "online_at": "2026-12-24 15:48:46",
   "last_hotupdate": "2026-12-24 15:40:51",
   "note": "例行上报（once）",
   "deferred_assets": {
@@ -45,6 +45,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-24 15:43:59",
-  "stage": 2
+  "progress_at": "2026-12-24 15:45:47",
+  "stage": 3
 }
