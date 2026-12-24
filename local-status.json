@@ -6,17 +6,17 @@
   "sharecfg_count": 32,
   "lua_files": null,
   "busy": true,
-  "phase": "running",
+  "phase": "partial",
   "lock": true,
-  "pid": 15116,
-  "online_at": "2026-12-24 11:36:18",
+  "pid": 920,
+  "online_at": "2026-12-24 11:39:05",
   "last_hotupdate": "2026-12-24 11:15:27",
   "note": "例行上报（once）",
   "deferred_assets": {
     "version": "9.8.174",
     "baseline": "9.7.445",
-    "count": 72718,
-    "total_mb": 20056.0,
+    "count": 72699,
+    "total_mb": 20055.5,
     "max_mb": 3000,
     "reason": "over_cap"
   },
@@ -45,6 +45,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-24 11:34:37",
-  "stage": 3
+  "progress_at": "2026-12-24 11:37:41",
+  "stage": null
 }
