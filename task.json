@@ -21,11 +21,30 @@
   "from_version": "9.8.166",
   "issued_at": "2026-12-24 11:12:54",
   "issued_reason": "本机 9.8.166 落后于云端 9.8.174",
-  "status": "running",
+  "status": "failed",
   "claimed_at": "2026-12-24 11:41:41",
-  "finished_at": null,
-  "result": null,
-  "updated_at": "2026-12-24 11:41:41",
+  "finished_at": "2026-12-24 11:42:36",
+  "result": {
+    "ok": false,
+    "pending": [
+      "description_audit"
+    ],
+    "error": null,
+    "executed": true,
+    "check_only": false,
+    "server_content_signature": "bbb98f34b26844e44f23a3a6c562cafe44cc477241e485f014f1ba949365261a",
+    "deferred_assets": {
+      "version": "9.8.174",
+      "baseline": "9.7.445",
+      "count": 91907,
+      "total_mb": 26008.3,
+      "max_mb": 3000,
+      "reason": "over_cap"
+    },
+    "changed": true,
+    "message": "已复核上批出图文件，续跑自动查错"
+  },
+  "updated_at": "2026-12-24 11:42:36",
   "claimed_pid": 36204,
   "claim_token": "bc2126a4474949d0b221aa38e119acb6"
 }
