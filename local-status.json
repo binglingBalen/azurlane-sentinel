@@ -6,10 +6,10 @@
   "sharecfg_count": 32,
   "lua_files": null,
   "busy": true,
-  "phase": "done",
+  "phase": "running",
   "lock": true,
-  "pid": 38508,
-  "online_at": "2026-12-24 15:37:25",
+  "pid": 32980,
+  "online_at": "2026-12-24 15:40:45",
   "last_hotupdate": "2026-12-24 11:15:27",
   "note": "例行上报（once）",
   "deferred_assets": {
@@ -23,7 +23,7 @@
   "asset_snapshot_version": "9.7.445",
   "content_signature": "bbb98f34b26844e44f23a3a6c562cafe44cc477241e485f014f1ba949365261a",
   "content_schema": 1,
-  "generation_pending": false,
+  "generation_pending": true,
   "description_audit": {
     "version": "9.8.174",
     "signature": "31a6e98f7cc8a8eac6caf197733f0f1c5f803571f8bac37b4f9570a25d64bd20",
@@ -45,6 +45,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-24 11:49:44",
-  "stage": null
+  "progress_at": "2026-12-24 15:40:37",
+  "stage": 0
 }
