@@ -9,7 +9,7 @@
   "phase": "running",
   "lock": true,
   "pid": 38168,
-  "online_at": "2026-12-24 23:08:34",
+  "online_at": "2026-12-24 23:10:54",
   "last_hotupdate": "2026-12-24 23:01:10",
   "note": "例行上报（once）",
   "deferred_assets": {
@@ -26,9 +26,9 @@
   "generation_pending": false,
   "description_audit": {
     "version": "9.8.174",
-    "signature": "aabd0c4388aada34472b762194dfbdad657bb15069dc8a6ad8bc0c4ee11c68d1",
+    "signature": "5623a58ecc47e2ebcbcc9608b2effef7a9fffcea3c56c037d78f084bd4d104f7",
     "status": "reviewing",
-    "generated": "2026-12-24 15:49:54",
+    "generated": "2026-12-24 23:09:50",
     "counts": {
       "confirmed_equal": 27035,
       "confirmed_difference": 821
