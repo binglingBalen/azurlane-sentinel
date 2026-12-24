@@ -5,11 +5,11 @@
   "scripts64_md5": "02681cb1cb6db0cb1c2cb941604a7ea5",
   "sharecfg_count": 32,
   "lua_files": null,
-  "busy": true,
-  "phase": "running",
-  "lock": true,
-  "pid": 24904,
-  "online_at": "2026-12-24 15:51:06",
+  "busy": false,
+  "phase": "done",
+  "lock": false,
+  "pid": 38632,
+  "online_at": "2026-12-24 15:53:45",
   "last_hotupdate": "2026-12-24 15:40:51",
   "note": "例行上报（once）",
   "deferred_assets": {
@@ -45,6 +45,6 @@
       "required": "逐条核查全部描述条件和效果，不能用参数相等替代整技能核查"
     }
   },
-  "progress_at": "2026-12-24 15:50:34",
-  "stage": 3
+  "progress_at": "2026-12-24 15:51:45",
+  "stage": null
 }
