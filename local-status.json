@@ -8,10 +8,10 @@
   "busy": false,
   "phase": "done",
   "lock": false,
-  "pid": 30500,
-  "online_at": "2026-12-31 15:30:32",
+  "pid": 25612,
+  "online_at": "2026-12-31 15:32:47",
   "last_hotupdate": "2026-12-31 15:22:05",
-  "note": "task-9.8.174-596cda1a741fc3a5 → done",
+  "note": "例行上报（once）",
   "deferred_assets": {
     "version": "9.8.174",
     "baseline": "9.7.445",
