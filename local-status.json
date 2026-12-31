@@ -8,8 +8,8 @@
   "busy": false,
   "phase": "done",
   "lock": false,
-  "pid": 36760,
-  "online_at": "2026-12-31 21:02:55",
+  "pid": 20772,
+  "online_at": "2026-12-31 21:05:05",
   "last_hotupdate": "2026-12-31 15:22:05",
   "note": "例行上报（once）",
   "deferred_assets": {
