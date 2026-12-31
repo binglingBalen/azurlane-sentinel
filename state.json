@@ -1,8 +1,8 @@
 {
   "_说明": "版本哨兵状态，由 GitHub Actions 自动维护（不要手改）。azhash = 上次观测到的版本指纹；version = 对应版本号；changes = 累计检测到多少次变化；history = 变化历史（最近 200 条）；last_alive = 每日心跳（用于避免 scheduled workflow 因 60 天无活动被禁用）。",
-  "azhash": "$azhash$9$8$174$6cf79930b29cdb1e",
+  "azhash": "$azhash$9$8$174$44d46afe6681b4d6",
   "version": "9.8.174",
-  "changes": 37,
+  "changes": 38,
   "history": [
     {
       "azhash": "$azhash$9$7$410$18e78750de62b4a0",
@@ -225,15 +225,21 @@
       "version": "9.8.174",
       "at": "2026-12-24 22:59:38",
       "from": "$azhash$9$8$174$55491234c44c151f"
+    },
+    {
+      "azhash": "$azhash$9$8$174$44d46afe6681b4d6",
+      "version": "9.8.174",
+      "at": "2026-12-31 15:20:42",
+      "from": "$azhash$9$8$174$6cf79930b29cdb1e"
     }
   ],
   "first_seen": "2026-10-16 22:37:42",
-  "last_change": "2026-12-24 22:59:38",
+  "last_change": "2026-12-31 15:20:42",
   "last_alive": "2026-12-31",
   "manifest_cache": {
-    "name": "$azhash$9$8$174$6cf79930b29cdb1e",
+    "name": "$azhash$9$8$174$44d46afe6681b4d6",
     "names": [
-      "$azhash$9$8$174$6cf79930b29cdb1e",
+      "$azhash$9$8$174$44d46afe6681b4d6",
       "$cvhash$1507$1383bc7e93031c06",
       "$l2dhash$1722$01923eaa9eba9611",
       "$pichash$1400$2db3f23c0cb85386",
@@ -241,21 +247,21 @@
       "$paintinghash$1922$85a55955ab6057a4",
       "$mangahash$1401$dba1d11cbd301983",
       "$cipherhash$1310$5caeaadfa764a04e",
-      "$dormhash$1612$53a5625ed2e36cc8",
+      "$dormhash$1612$eb981b7cefe1f45d",
       "$maphash$408$8ea51be9cca211ac"
     ],
-    "signature": "bd6086387899084f5dc70ad52e1e6526b296b5a92a7b1a3d7090f80688c5779f",
-    "etag": "\"0508D40CF8EFB03747878162978B83C0\"",
-    "last_modified": "Thu, 24 Dec 2026 14:16:26 GMT",
-    "endpoint": "https://blhx-patch-oss.oss-cn-hangzhou.aliyuncs.com/android/hash/$azhash$9$8$174$6cf79930b29cdb1e",
-    "entries": 67118,
-    "bytes": 4317197
+    "signature": "596cda1a741fc3a525b9d8baa1e43b48022d23860ccf7faeb7dc447919a1e90a",
+    "etag": "\"8C5067ACA4B34A5E6B8F865F72A359BE\"",
+    "last_modified": "Thu, 31 Dec 2026 03:26:41 GMT",
+    "endpoint": "https://blhx-patch-oss.oss-cn-hangzhou.aliyuncs.com/android/hash/$azhash$9$8$174$44d46afe6681b4d6",
+    "entries": 67121,
+    "bytes": 4317369
   },
-  "last_probe": "2026-12-31 15:19:40",
-  "content_signature": "bd6086387899084f5dc70ad52e1e6526b296b5a92a7b1a3d7090f80688c5779f",
+  "last_probe": "2026-12-31 15:20:42",
+  "content_signature": "596cda1a741fc3a525b9d8baa1e43b48022d23860ccf7faeb7dc447919a1e90a",
   "content_schema": 1,
   "manifest_names": [
-    "$azhash$9$8$174$6cf79930b29cdb1e",
+    "$azhash$9$8$174$44d46afe6681b4d6",
     "$cvhash$1507$1383bc7e93031c06",
     "$l2dhash$1722$01923eaa9eba9611",
     "$pichash$1400$2db3f23c0cb85386",
@@ -263,7 +269,7 @@
     "$paintinghash$1922$85a55955ab6057a4",
     "$mangahash$1401$dba1d11cbd301983",
     "$cipherhash$1310$5caeaadfa764a04e",
-    "$dormhash$1612$53a5625ed2e36cc8",
+    "$dormhash$1612$eb981b7cefe1f45d",
     "$maphash$408$8ea51be9cca211ac"
   ]
 }
