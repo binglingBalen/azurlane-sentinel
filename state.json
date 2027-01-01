@@ -253,7 +253,7 @@
     "signature": "596cda1a741fc3a525b9d8baa1e43b48022d23860ccf7faeb7dc447919a1e90a",
     "etag": "\"8C5067ACA4B34A5E6B8F865F72A359BE\"",
     "last_modified": "Thu, 31 Dec 2026 03:26:41 GMT",
-    "endpoint": "https://line3-patch-blhx.bilibiligame.net/android/hash/$azhash$9$8$174$44d46afe6681b4d6",
+    "endpoint": "https://blhx-patch-oss.oss-cn-hangzhou.aliyuncs.com/android/hash/$azhash$9$8$174$44d46afe6681b4d6",
     "entries": 67121,
     "bytes": 4317369
   },
